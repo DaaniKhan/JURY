@@ -54,7 +54,7 @@ All code is in `main/`. Run every command from inside `main/`.
     │
     │  # Supplementary and robustness analyses
     ├── curves_extended.py       extended k / shot curves
-    ├── robustness_tanimoto.py   cosine vs Tanimoto kNN for ECFP
+    ├── robustness_tanimoto.py   cosine vs Tanimoto for ECFP
     └── robustness_lambda.py     ridge lambda sensitivity
 ```
 
