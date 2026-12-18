@@ -15,6 +15,12 @@ They are evaluated on the 73 ADMET tasks of DeepPK (49 classification, 24 regres
 
 Paper: [link to be added]
 
+<p align="center">
+  <img src="methodology_figure.png" alt="Overview of the JURY evaluation framework" width="100%">
+</p>
+
+*Overview of the JURY evaluation framework. Frozen embeddings from ten chemical language models and the ECFP baseline are read by four probes (a–d), the first two training-free and the last two trained, shown on an example classification task (class 0, class 1) and a regression task. Scores are converted to skill scores, ranked within each probe, and compared across probes.*
+
 ## Repository layout
 
 All code is in `main/`. Run every command from inside `main/`.
