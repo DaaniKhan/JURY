@@ -13,7 +13,7 @@ JURY evaluates chemical language models from frozen embeddings. Ten pretrained m
 
 They are evaluated on the 73 ADMET tasks of DeepPK (49 classification, 24 regression). Scores are skill-normalised against a RANDOM chance floor, ranked within each probe, and compared across probes.
 
-Paper: [link to be added]
+Paper: **Preprint** [JURY](https://www.researchsquare.com/article/rs-10420771/v1)
 
 <p align="center">
   <img src="methodology_figure.png" alt="Overview of the JURY evaluation framework" width="100%">
