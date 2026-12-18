@@ -34,7 +34,7 @@ All code is in `main/`. Run every command from inside `main/`.
     ├── extract_embeddings.py    cache embeddings of the 10 models
     ├── ecfp_embeddings.py       cache ECFP fingerprints
     ├── run_probes.py            run the four probes, write predictions/
-    ├── metrics.py               metrics + bootstrap CIs + RANDOM floors; --merge_mlpfull
+    ├── metrics.py               metrics + bootstrap CIs + RANDOM floors
     ├── aggregate.py             skill-score normalisation and ranking
     ├── stats.py                 Friedman/Nemenyi, Kendall tau-b and W
     │
