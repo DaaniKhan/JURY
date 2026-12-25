@@ -236,8 +236,8 @@ class MolEncoderLoader(BaseModelLoader):
     the tokenizer doesn't produce them at all, so the pop is a no-op. Either
     way, no intervention required.
 
-    Output: pooler_output is present for both BERT and RoBERTa base classes,
-    so the script's masked-model path returns the [CLS] pooler vector directly.
+    Output: ModernBERT exposes no pooler_output, so extract_embedding falls
+    through to the attention-masked mean of the last hidden state.
     """
     def load(self):
         print(f"Loading MolEncoder (masked): {self.model_name}")
