@@ -333,6 +333,9 @@ MODEL_LOADERS = {
     "fabikru/MolEncoder": MolEncoderLoader,
 }
 
+# ChemBERTa-77M, ChemBERT-ChEMBL ship without trained pooler weights, so AutoModel creates a randomly initialised (unseeded) pooler at load time. 
+# This does not affect the probes: the model is loaded once per dataset (extract_embeddings.py) and the same pooler is applied to every train and test molecule of that dataset,
+# so the embedding space is consistent within each dataset.
 
 def load_model_and_tokenizer(model_name, device, method=None):
     """
